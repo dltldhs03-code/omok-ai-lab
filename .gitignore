@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.venv/
+data/karesis/
+data/gomocup/
+data/tactics/
+outputs/
+weights/
+*.pt
+*.pth
+*.onnx
